@@ -5,6 +5,14 @@
 <head>
 <meta charset="UTF-8">
 <title>Insert title here</title>
+ <style>
+    form {
+      border: 2px solid black;   /* Border line */
+      padding: 20px;             /* Space inside */
+      width: 300px;
+      margin: 50px auto;         /* Center horizontally */
+    }
+  </style>
 </head>
 <body>
    <center> 
